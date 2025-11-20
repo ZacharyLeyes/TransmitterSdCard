@@ -1,0 +1,15 @@
+../Core/Src/Nrf24.c:23:6:nrf24_WriteReg	24	static
+../Core/Src/Nrf24.c:42:6:nrf24_WriteRegMulti	32	static
+../Core/Src/Nrf24.c:61:6:nrf24_ReadRegMulti	24	static
+../Core/Src/Nrf24.c:73:6:configure	8	static
+../Core/Src/Nrf24.c:90:6:tx_mode	24	static
+../Core/Src/Nrf24.c:106:9:nrf24_ReadReg	24	static
+../Core/Src/Nrf24.c:118:9:nrf24_transmit	24	static
+../Core/Src/Nrf24.c:151:6:rx_mode	24	static
+../Core/Src/Nrf24.c:176:9:isDataAvailable	24	static
+../Core/Src/Nrf24.c:189:6:nrf24_Receive	24	static
+../Core/Src/Nrf24.c:212:6:nrfCommand	16	static
+../Core/Src/Nrf24.c:221:6:CE_Select	8	static
+../Core/Src/Nrf24.c:226:6:CE_Unselect	8	static
+../Core/Src/Nrf24.c:232:6:CSN_Select	8	static
+../Core/Src/Nrf24.c:236:6:CSN_Unselect	8	static
